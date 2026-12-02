@@ -1,5 +1,9 @@
 # PoseBook — decision log
 
+Append-only, newest first: what was decided, why, what was rejected. PoseBook only — suite-wide decisions live in `../DECISIONS.md`, which wins on conflict. Entries are true as of their date.
+
+---
+
 ## 2026-09-07 — The repo is published Foodsum-shaped: sources ignored, corpus served, manifest exported
 
 **Decided (salroid: *"I want to fucking use it my app and all frames should
@@ -76,29 +80,6 @@ touch it and that is what was verified today. **Also: the ref is `@1`, not
 **The repo was PRIVATE when first pushed**, which is why jsDelivr 404'd
 everything; salroid made it public mid-session. Worth knowing: a private repo
 fails at the CDN with a 404 that looks exactly like a wrong path.
-
-**Why PoseBook is the way it is.** Append-only, newest first: when a decision is
-made, record it here *at the time*, with the reasoning and what was rejected.
-A decision whose reason isn't written down gets re-litigated, or quietly undone
-by whoever touches it next.
-
-**Scope: PoseBook only.** Decisions that bind every app — the Core design system,
-the page shape, the integration contract, analytics, deploy and security — live
-in **`../DECISIONS.md`** and are referenced from here, never restated. If a
-decision here disagrees with that file about something suite-wide, that file
-wins.
-
-> **⚠️ HISTORICAL RECORD — append-only. Entries are true AS OF THEIR DATE.**
->
-> Entries written before **2026-08-27** describe the retired DigitalOcean
-> droplet (`165.22.216.48`, PM2). The suite runs in Docker on the VPS
-> `200.234.42.67` and deploys are `cd Lumen && ./deploy-vps.sh <App>`.
-> **Never take infrastructure facts from this file** — take the reasoning; take
-> the host, the deploy command and the runtime from `Lumen/DEPLOY.md`.
-
-Format: what was decided · why · what was rejected · consequences.
-
----
 
 ## 2026-09-06 — Renamed Kinetic → PoseBook, because it is going open source
 
